@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linne Studio</title>
+
+<link rel="icon" type="image/png" href="src/icone.png">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #0b0b0f;
+  color: #fff;
+}
+
+/* GERAL */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 16px;
+}
+
+section {
+  padding: 120px 0;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+
+p {
+  color: #ccc;
+  max-width: 800px;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(to right,
+      rgba(0, 0, 0, 0.85),
+      rgba(0, 0, 0, 0.2)
+    ),
+    url("https://mir-s3-cdn-cf.behance.net/project_modules/source/6456cc183167537.654156f5d164d.png")
+    center / cover no-repeat;
+}
+
+.hero h1 {
+  font-size: 52px;
+  max-width: 700px;
+}
+
+.hero span {
+  color: #ff8a00;
+}
+
+.hero p {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,.6);
+  backdrop-filter: blur(10px);
+  z-index: 999;
+}
+
+.nav-content {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 25px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ff8a00;
+}
+
+/* SERVIÇOS */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: #151520;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #ff8a00;
+}
+
+/* FOTOS */
+.photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  gap: 20px;
+}
+
+.photo {
+  height: 220px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+/* VIDEO */
+.video iframe {
+  width: 100%;
+  height: 500px;
+  border: none;
+}
+
+/* MARKETING – imagens completas */
+.marketing-img {
+  height: 360px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #0b0b0f;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  background: radial-gradient(circle at center, #151520, #0b0b0f);
+}
+
+.cta h2 {
+  font-size: 42px;
+}
+
+.cta a {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 40px;
+  background: #ff8a00;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+/* FOOTER */
+footer {
+  background: #050508;
+  padding: 80px 0 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-grid a {
+  color: #ccc;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .video iframe {
+    height: 250px;
+  }
+}
+
+@media (max-width: 1024px) {
+  nav .nav-content > div {
+    display: none;
+  }
+
+  nav .nav-content {
+    justify-content: center;
+  }
+
+  nav .nav-content a {
+    margin: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container nav-content">
+    <a href="#home">
+      <img src="src/logo.png" alt="Linne Studio" style="height: 32px;">
+    </a>
+    <div>
+      <a href="#servicos">Serviços</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#marketing">Marketing</a>
+      <a href="https://wa.me/5554981336730">Contato</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="container">
+    <h1>Criamos marcas, conteúdos <br><span>e experiências digitais</span></h1>
+    <p>Marketing, fotografia e audiovisual para marcas que querem ser vistas, lembradas e escolhidas.</p>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div class="container">
+    <h2>Serviços</h2>
+    <div class="services-grid">
+      <div class="service-card" onclick="location.href='#marketing'">Marketing</div>
+      <div class="service-card" onclick="location.href='#identidade'">Identidade Visual</div>
+      <div class="service-card" onclick="location.href='#fotos'">Foto</div>
+      <div class="service-card" onclick="location.href='#videos'">Vídeo</div>
+    </div>
+  </div>
+</section>
+
+<!-- IDENTIDADE -->
+<section id="identidade">
+  <div class="container">
+    <h2>Identidade Visual</h2>
+    <p>
+      A identidade visual é o conjunto de elementos que traduzem a essência de uma marca em forma de imagem, cor e linguagem. É ela que faz uma empresa ser reconhecida, lembrada e percebida como profissional desde o primeiro contato.<br><br>
+
+Na Linne, a identidade visual vai além de um logo bonito. Desenvolvemos marcas com propósito, estratégia e personalidade, alinhando estética e posicionamento para que cada detalhe comunique exatamente o que a marca representa.<br><br>
+
+Trabalhamos com estudo de público, valores e objetivos para criar sistemas visuais consistentes, aplicáveis e atemporais, que funcionam tanto no digital quanto no físico. O resultado é uma marca coerente, forte e preparada para crescer, se destacar no mercado e criar conexão real com as pessoas.
+    </p>
+  </div>
+</section>
+
+<!-- FOTOS -->
+<section id="fotos">
+  <div class="container">
+    <h2>Últimas fotografias</h2>
+    <div class="photos">
+      <div class="photo" style="background-image:url('src/foto1.jpeg')"></div>
+      <div class="photo" style="background-image:url('src/foto2.jpeg')"></div>
+      <div class="photo" style="background-image:url('src/foto3.jpeg')"></div>
+      <div class="photo" style="background-image:url('src/foto4.jpeg')"></div>
+      <div class="photo" style="background-image:url('src/foto5.jpeg')"></div>
+      <div class="photo" style="background-image:url('src/foto6.jpeg')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section id="videos">
+  <div class="container video">
+    <h2 style="text-align:center;">Vídeos</h2>
+    <iframe src="https://player.vimeo.com/video/1162240853"
+      allow="autoplay; fullscreen; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<!-- MARKETING -->
+<section id="marketing">
+  <div class="container">
+    <h2 style="text-align:center;">Marketing</h2>
+
+    <div class="photos marketing-photos">
+      <div class="photo marketing-img" style="background-image:url('src/insta1.png')"></div>
+      <div class="photo marketing-img" style="background-image:url('src/insta2.png')"></div>
+    </div>
+
+    <p style="text-align:center; margin-top:40px;">
+      <center>Transformação estratégica da presença digital com foco em posicionamento, consistência e resultado.
+Atuamos na gestão de redes sociais de forma planejada, indo além de postagens isoladas. Desenvolvemos estratégias alinhadas ao posicionamento da marca, definindo linguagem, estética, narrativa e objetivos claros para cada etapa da comunicação.
+
+Trabalhamos para que cada conteúdo fortaleça a identidade da marca, gere reconhecimento, autoridade e conexão com o público certo. A gestão envolve planejamento de conteúdo, direção criativa, produção visual, acompanhamento de desempenho e ajustes estratégicos contínuos, sempre focados em crescimento, relevância e conversão.</center>
+    </p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container">
+    <h2>Sua marca não precisa aparecer mais.<br>Precisa se posicionar corretamente.</h2>
+    <a href="https://wa.me/5554981336730">Vamos conversar</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <strong>Localização</strong>
+      <p>Rua Vila Lobos, 67, Flora, Vacaria RS</p>
+    </div>
+
+    <div>
+      <a href="https://wa.me/5554981336730">Whatsapp</a>
+      <a href="https://www.facebook.com/">Facebook</a>
+      <a href="https://www.instagram.com/linne_studioo/">Instagram</a>
+    </div>
+
+    <div>
+      <img src="src/logo.png" alt="Linne Studio" style="max-width:160px;">
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Linne Studio
+  </div>
+</footer>
+
+</body>
+</html>
